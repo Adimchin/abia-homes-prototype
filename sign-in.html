@@ -1,0 +1,511 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abia Homes — Sign In</title>
+  <script src="js/tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-green': '#12352A',
+        'warm-cream': '#F6EFE3',
+        'terracotta': '#C75B39',
+        'ochre': '#E3A82B',
+        'charcoal': '#1C1B18',
+        'primary': '#12352A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3F9E8',
+        'on-primary-container': '#12352A',
+        'secondary': '#A13F1F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE8',
+        'on-secondary-container': '#711D00',
+        'tertiary': '#E3A82B',
+        'on-tertiary': '#1C1B18',
+        'tertiary-container': '#FFEED8',
+        'on-tertiary-container': '#422D00',
+        'surface': '#F6EFE3',
+        'surface-dim': '#E8E0D2',
+        'surface-bright': '#FFF9F0',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAF4EA',
+        'surface-container': '#EFE7D8',
+        'surface-container-high': '#E6DDD0',
+        'surface-container-highest': '#DDD3C4',
+        'on-surface': '#1C1B18',
+        'on-surface-variant': '#4A463E',
+        'outline': '#7B776D',
+        'outline-variant': '#CFC7B8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col pb-24 md:pb-0 selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navigation (Logged-Out State) -->
+  <header class="sticky top-0 z-40 bg-surface/95 border-b border-dashed border-outline-variant backdrop-blur-md shadow-sm transition-shadow duration-300">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-2 md:gap-gutter-md">
+      <a href="index.html" class="inline-flex items-center gap-2.5 md:gap-3 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md transition-colors duration-300 ease-out">
+        <span class="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-md bg-primary text-on-primary shadow-sm">
+          <svg width="24" height="22" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+            <path d="M2 12L9.5 3.5L17 12" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M5.5 11V20.5H13.5V11" stroke="#F6EFE3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M7.5 15.5H11.5" stroke="#E3A82B" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M18 6V20.5M23.5 6V20.5M18 13.25H23.5" stroke="#F6EFE3" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="flex flex-col">
+          <span class="font-headline text-headline-sm text-on-surface leading-none" data-design-text-token="headline-sm">Abia Homes</span>
+          <span class="hidden sm:block font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Aba Pilot</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="index.html#featured-homes" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Find a Home</a>
+        <a href="index.html#how-it-works" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">How It Works</a>
+        <a href="index.html#neighbourhoods" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Neighbourhoods</a>
+        <a href="index.html#verification" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Verification</a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:gap-gutter-md shrink-0">
+        <a href="sign-in.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="hidden sm:inline-flex items-center justify-center text-primary px-gutter-md py-2.5 rounded-full font-label text-label-lg hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out motion-reduce:transform-none hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.98]">
+          <span data-design-text-token="label-lg">Log in</span>
+        </a>
+        <a href="sign-up.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary text-on-primary px-3.5 md:px-gutter-lg py-2 md:py-2.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+          <span data-design-text-token="label-lg">Create free account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-gutter-lg md:py-gutter-xl">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+        <!-- Left Editorial Split-Screen Column -->
+        <aside class="lg:col-span-5 relative rounded-xl overflow-hidden bg-primary text-on-primary min-h-[260px] lg:min-h-[620px] flex flex-col justify-between p-gutter-lg md:p-gutter-xl border border-dashed border-outline-variant" data-reveal="left">
+          <img src="images/image_1.png" alt="Modern Nigerian residential apartment building in Aba, Abia State" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-deep-green via-deep-green/80 to-deep-green/40" aria-hidden="true"></div>
+
+          <div class="relative z-10 flex items-center justify-between gap-gutter-sm">
+            <div class="inline-flex items-center gap-2.5 bg-surface/95 text-on-surface px-3.5 py-2 rounded-full border border-dashed border-outline-variant">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-primary text-on-primary">
+                <svg width="14" height="13" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+                  <path d="M2 12L9.5 3.5L17 12" stroke="#F6EFE3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M5.5 11V20.5H13.5V11" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M7.5 15.5H11.5" stroke="#E3A82B" stroke-width="2.2" stroke-linecap="round"></path>
+                  <path d="M18 6V20.5M23.5 6V20.5M18 13.25H23.5" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round"></path>
+                </svg>
+              </span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Abia Homes • Aba</span>
+            </div>
+          </div>
+
+          <div class="relative z-10 flex flex-col gap-gutter-md pt-gutter-xl">
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+              Find home. Build trust. <em class="italic font-medium text-tertiary">Start in Aba.</em>
+            </h2>
+
+            <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-dashed border-on-primary/30">
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">verified_user</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">ID-verified agents</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">videocam</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Video-checked listings</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">receipt_long</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">No hidden fees</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Right Sign-In Form Card -->
+        <section class="lg:col-span-7 bg-surface-container-lowest rounded-xl border border-dashed border-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-between gap-gutter-lg" data-reveal="right">
+          <div class="flex flex-col gap-gutter-lg">
+            <!-- Top Row -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm pb-gutter-md border-b border-dashed border-outline-variant">
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                New to Abia Homes?
+                <a href="sign-up.html" class="font-label text-label-lg text-primary underline underline-offset-4 hover:text-secondary ml-1 transition-colors duration-300 ease-out hover:underline decoration-2">Create free account</a>
+              </p>
+
+              <span class="self-start sm:self-auto inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/15 text-primary font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">lock</span>
+                <span>Secure sign-in</span>
+              </span>
+            </div>
+
+            <!-- Heading -->
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Welcome back
+              </h1>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Sign in with your phone number or email to access your saved homes and inspections.
+              </p>
+            </div>
+
+            <!-- Google Button + Divider -->
+            <div class="flex flex-col gap-gutter-md">
+              <a href="logged-in.html" class="w-full inline-flex items-center justify-center gap-2.5 bg-surface-container-low text-on-surface border border-outline-variant px-gutter-lg py-3 rounded-full font-label text-label-lg hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"></path>
+                  <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"></path>
+                  <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"></path>
+                  <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"></path>
+                </svg>
+                <span data-design-text-token="label-lg">Continue with Google</span>
+              </a>
+              <div class="flex items-center gap-gutter-md">
+                <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">or</span>
+                <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              </div>
+            </div>
+
+            <!-- Sign In Form -->
+            <form onsubmit="handleSignInSubmit(event)" class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-1.5">
+                <label for="signin-identifier" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Phone number or email</label>
+                <input id="signin-identifier" type="text" required placeholder="e.g. 0803 456 7890 or adaeze@aba-mail.ng" oninput="clearFieldError(&#39;signin-identifier&#39;, &#39;signin-identifier-error&#39;)" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                <p id="signin-identifier-error" class="hidden font-body text-body-sm text-error" role="alert">Enter a valid Nigerian phone number or email address.</p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2">
+                  <label for="signin-password" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Password</label>
+                  <button type="button" onclick="toggleForgotNote()" class="font-label text-label-md text-primary underline underline-offset-4 hover:text-secondary">
+                    Forgot password?
+                  </button>
+                </div>
+                <div class="relative flex items-center">
+                  <input id="signin-password" type="password" required placeholder="Enter your password" oninput="clearFieldError(&#39;signin-password&#39;, &#39;signin-password-error&#39;)" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 pl-3.5 pr-11 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                  <button type="button" onclick="togglePassword(&#39;signin-password&#39;, this)" aria-label="Show password" class="absolute right-3 text-on-surface-variant hover:text-primary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                  </button>
+                </div>
+                <p id="signin-password-error" class="hidden font-body text-body-sm text-error" role="alert">Enter your password (at least 6 characters).</p>
+              </div>
+
+              <!-- Inline Forgot Password Helper (Hidden by default) -->
+              <div id="forgot-password-note" hidden class="p-gutter-md rounded-lg bg-surface-container-low border border-dashed border-outline-variant flex items-start justify-between gap-gutter-sm">
+                <div class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">mark_chat_read</span>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Enter your phone number or email above, and we can send a 6-digit reset code to your WhatsApp or inbox.
+                  </p>
+                </div>
+                <button type="button" onclick="toggleForgotNote()" aria-label="Close help" class="text-on-surface-variant hover:text-on-surface shrink-0">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+                </button>
+              </div>
+
+              <!-- BVN Trust Note -->
+              <div class="flex items-center gap-2.5 p-3 rounded-md bg-surface-container-low border border-dashed border-outline-variant">
+                <span class="material-symbols-outlined text-[18px] text-primary shrink-0" aria-hidden="true">lock</span>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  We will never ask for your BVN or bank details to sign in.
+                </p>
+              </div>
+
+              <!-- Desktop Sign In CTA -->
+              <a href="logged-in.html" onclick="return validateSignInLink(event)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex w-full items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+                <span id="signin-submit-label" data-design-text-token="label-lg">Sign in</span>
+                <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <p class="font-body text-body-sm text-on-surface-variant text-center pt-1" data-design-text-token="body-sm">
+                New to Abia Homes?
+                <a href="sign-up.html" class="font-label text-label-lg text-primary underline underline-offset-4 hover:text-secondary ml-1 transition-colors duration-300 ease-out hover:underline decoration-2">Create free account</a>
+              </p>
+            </form>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile Sticky Bottom CTA -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-dashed border-outline-variant px-gutter-md py-3 shadow-lg">
+    <a href="logged-in.html" onclick="return validateSignInLink(event)" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+      <span id="signin-mobile-label" data-design-text-token="label-lg">Sign in</span>
+      <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+    </a>
+  </div>
+
+  <!-- Minimal Logged-Out Footer -->
+  <footer class="bg-surface-container text-on-surface border-t border-dashed border-outline-variant py-gutter-lg">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+        Abia Homes — Verified homes. Trusted agents. No hidden fees.
+      </p>
+      <div class="flex items-center gap-gutter-md">
+        <a href="index.html#verification" class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Verification standards</a>
+        <a href="index.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Back to home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function togglePassword(id, btn) {
+      const input = document.getElementById(id);
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+        btn.setAttribute('aria-label', 'Hide password');
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+        btn.setAttribute('aria-label', 'Show password');
+      }
+    }
+
+    function toggleForgotNote() {
+      const el = document.getElementById('forgot-password-note');
+      if (el) el.hidden = !el.hidden;
+    }
+
+    function showFieldError(inputId, errorId) {
+      const input = document.getElementById(inputId);
+      const err = document.getElementById(errorId);
+      if (err) err.classList.remove('hidden');
+      if (input) {
+        input.setAttribute('aria-invalid', 'true');
+        input.classList.remove('border', 'border-outline-variant', 'bg-surface-container-low/50');
+        input.classList.add('border-2', 'border-error', 'bg-error-container/20');
+      }
+    }
+
+    function clearFieldError(inputId, errorId) {
+      const input = document.getElementById(inputId);
+      const err = document.getElementById(errorId);
+      if (err) err.classList.add('hidden');
+      if (input) {
+        input.setAttribute('aria-invalid', 'false');
+        input.classList.remove('border-2', 'border-error', 'bg-error-container/20');
+        input.classList.add('border', 'border-outline-variant', 'bg-surface-container-low/50');
+      }
+    }
+
+    function isValidIdentifier(val) {
+      const trimmed = val.trim();
+      if (!trimmed) return false;
+      if (trimmed.includes('@')) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed);
+      }
+      const digits = trimmed.replace(/\D/g, '');
+      return digits.length === 10 || (digits.length === 11 && digits.startsWith('0')) || (digits.length === 13 && digits.startsWith('234'));
+    }
+
+    function validateSignInLink(e) {
+      const idInput = document.getElementById('signin-identifier');
+      const passInput = document.getElementById('signin-password');
+      let firstInvalid = null;
+
+      if (!isValidIdentifier(idInput.value)) {
+        showFieldError('signin-identifier', 'signin-identifier-error');
+        if (!firstInvalid) firstInvalid = idInput;
+      } else {
+        clearFieldError('signin-identifier', 'signin-identifier-error');
+      }
+
+      if (!passInput.value || passInput.value.length < 6) {
+        showFieldError('signin-password', 'signin-password-error');
+        if (!firstInvalid) firstInvalid = passInput;
+      } else {
+        clearFieldError('signin-password', 'signin-password-error');
+      }
+
+      if (firstInvalid) {
+        if (e) e.preventDefault();
+        firstInvalid.focus();
+        return false;
+      }
+
+      return true;
+    }
+
+    function handleSignInSubmit(e) {
+      if (e) e.preventDefault();
+    }
+  </script>
+
+
+
+  <!-- Scroll effects: visual states are Tailwind utilities; a small
+       IntersectionObserver script below only toggles those classes. -->
+  <div id="scroll-progress" class="fixed top-0 left-0 z-50 h-1 w-full origin-left scale-x-0 bg-secondary pointer-events-none" aria-hidden="true"></div>
+  <button id="back-to-top" type="button" aria-label="Back to top"
+    class="group fixed bottom-24 right-5 md:bottom-6 md:right-6 z-50 inline-flex h-11 w-11 items-center justify-center rounded-full bg-primary text-on-primary shadow-lg opacity-0 translate-y-4 pointer-events-none transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-xl active:scale-95 motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+    <span class="material-symbols-outlined transition-transform duration-300 ease-out group-hover:-translate-y-0.5" aria-hidden="true">arrow_upward</span>
+  </button>
+  <!-- Tailwind safelist: scroll-reveal states toggled by the script -->
+  <div class="hidden opacity-0 opacity-100 translate-y-8 translate-y-0 -translate-x-8 translate-x-8 translate-x-0 scale-95 scale-100 delay-100 delay-200 delay-300 will-change-transform" aria-hidden="true"></div>
+  <script>
+    (function () {
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+      var HIDDEN = {
+        up: ['opacity-0', 'translate-y-8'],
+        left: ['opacity-0', '-translate-x-8'],
+        right: ['opacity-0', 'translate-x-8'],
+        zoom: ['opacity-0', 'scale-95']
+      };
+      var SHOWN = ['opacity-100', 'translate-y-0', 'translate-x-0', 'scale-100'];
+
+      function cleanup(el) {
+        // Remove reveal-only classes so hover transitions stay snappy
+        SHOWN.concat(['will-change-transform', 'delay-100', 'delay-200', 'delay-300', 'duration-700'])
+          .forEach(function (c) { el.classList.remove(c); });
+        if (el.hasAttribute('data-hover-duration')) el.classList.add('duration-300');
+      }
+      function reveal(el) {
+        (HIDDEN[el.getAttribute('data-reveal')] || HIDDEN.up)
+          .forEach(function (c) { el.classList.remove(c); });
+        SHOWN.forEach(function (c) { el.classList.add(c); });
+        window.setTimeout(function () { cleanup(el); }, 950);
+      }
+
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(cleanup);
+      } else {
+        revealEls.forEach(function (el) {
+          if (el.classList.contains('duration-300')) {
+            el.setAttribute('data-hover-duration', '');
+            el.classList.remove('duration-300');
+          }
+          el.classList.add('transition-all', 'duration-700', 'ease-out', 'will-change-transform');
+          (HIDDEN[el.getAttribute('data-reveal')] || HIDDEN.up)
+            .forEach(function (c) { el.classList.add(c); });
+        });
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              reveal(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+
+      var progress = document.getElementById('scroll-progress');
+      var backToTop = document.getElementById('back-to-top');
+      var header = document.querySelector('header');
+      var ticking = false;
+      function onScroll() {
+        var y = window.scrollY || document.documentElement.scrollTop;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        if (progress) progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
+        if (header) {
+          header.classList.toggle('shadow-md', y > 10);
+          header.classList.toggle('shadow-sm', y <= 10);
+        }
+        if (backToTop) {
+          var show = y > 600;
+          backToTop.classList.toggle('opacity-0', !show);
+          backToTop.classList.toggle('translate-y-4', !show);
+          backToTop.classList.toggle('pointer-events-none', !show);
+          backToTop.classList.toggle('opacity-100', show);
+          backToTop.classList.toggle('translate-y-0', show);
+        }
+        ticking = false;
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+      }, { passive: true });
+      onScroll();
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        });
+      }
+    })();
+  </script>
+</body></html>

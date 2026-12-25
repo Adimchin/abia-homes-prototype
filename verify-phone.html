@@ -1,0 +1,552 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abia Homes — Verify Phone Number</title>
+  <script src="js/tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-green': '#12352A',
+        'warm-cream': '#F6EFE3',
+        'terracotta': '#C75B39',
+        'ochre': '#E3A82B',
+        'charcoal': '#1C1B18',
+        'primary': '#12352A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3F9E8',
+        'on-primary-container': '#12352A',
+        'secondary': '#A13F1F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE8',
+        'on-secondary-container': '#711D00',
+        'tertiary': '#E3A82B',
+        'on-tertiary': '#1C1B18',
+        'tertiary-container': '#FFEED8',
+        'on-tertiary-container': '#422D00',
+        'surface': '#F6EFE3',
+        'surface-dim': '#E8E0D2',
+        'surface-bright': '#FFF9F0',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAF4EA',
+        'surface-container': '#EFE7D8',
+        'surface-container-high': '#E6DDD0',
+        'surface-container-highest': '#DDD3C4',
+        'on-surface': '#1C1B18',
+        'on-surface-variant': '#4A463E',
+        'outline': '#7B776D',
+        'outline-variant': '#CFC7B8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col pb-24 md:pb-0 selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navigation (Logged-Out State) -->
+  <header class="sticky top-0 z-40 bg-surface/95 border-b border-dashed border-outline-variant backdrop-blur-md shadow-sm transition-shadow duration-300">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-2 md:gap-gutter-md">
+      <a href="index.html" class="inline-flex items-center gap-2.5 md:gap-3 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md transition-colors duration-300 ease-out">
+        <span class="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-md bg-primary text-on-primary shadow-sm">
+          <svg width="24" height="22" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+            <path d="M2 12L9.5 3.5L17 12" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M5.5 11V20.5H13.5V11" stroke="#F6EFE3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M7.5 15.5H11.5" stroke="#E3A82B" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M18 6V20.5M23.5 6V20.5M18 13.25H23.5" stroke="#F6EFE3" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="flex flex-col">
+          <span class="font-headline text-headline-sm text-on-surface leading-none" data-design-text-token="headline-sm">Abia Homes</span>
+          <span class="hidden sm:block font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Aba Pilot</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="index.html#featured-homes" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Find a Home</a>
+        <a href="index.html#how-it-works" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">How It Works</a>
+        <a href="index.html#neighbourhoods" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Neighbourhoods</a>
+        <a href="index.html#verification" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Verification</a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:gap-gutter-md shrink-0">
+        <a href="sign-in.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="hidden sm:inline-flex items-center justify-center text-primary px-gutter-md py-2.5 rounded-full font-label text-label-lg hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out motion-reduce:transform-none hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.98]">
+          <span data-design-text-token="label-lg">Log in</span>
+        </a>
+        <a href="sign-up.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary text-on-primary px-3.5 md:px-gutter-lg py-2 md:py-2.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+          <span data-design-text-token="label-lg">Create free account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-gutter-lg md:py-gutter-xl">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+        <!-- Left Editorial Split-Screen Column -->
+        <aside class="lg:col-span-5 relative rounded-xl overflow-hidden bg-primary text-on-primary min-h-[260px] lg:min-h-[620px] flex flex-col justify-between p-gutter-lg md:p-gutter-xl border border-dashed border-outline-variant" data-reveal="left">
+          <img src="images/image_2.png" alt="Bright modern apartment interior in Aba" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-deep-green via-deep-green/80 to-deep-green/40" aria-hidden="true"></div>
+
+          <div class="relative z-10 flex items-center justify-between gap-gutter-sm">
+            <div class="inline-flex items-center gap-2.5 bg-surface/95 text-on-surface px-3.5 py-2 rounded-full border border-dashed border-outline-variant">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-primary text-on-primary">
+                <svg width="14" height="13" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+                  <path d="M2 12L9.5 3.5L17 12" stroke="#F6EFE3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M5.5 11V20.5H13.5V11" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M7.5 15.5H11.5" stroke="#E3A82B" stroke-width="2.2" stroke-linecap="round"></path>
+                  <path d="M18 6V20.5M23.5 6V20.5M18 13.25H23.5" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round"></path>
+                </svg>
+              </span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">WhatsApp Verification</span>
+            </div>
+          </div>
+
+          <div class="relative z-10 flex flex-col gap-gutter-md pt-gutter-xl">
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+              Find home. Build trust. <em class="italic font-medium text-tertiary">Start in Aba.</em>
+            </h2>
+
+            <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-dashed border-on-primary/30">
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">verified_user</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">ID-verified agents</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">videocam</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Video-checked listings</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">receipt_long</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">No hidden fees</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Right OTP Verification Card -->
+        <section class="lg:col-span-7 bg-surface-container-lowest rounded-xl border border-dashed border-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-between gap-gutter-lg" data-reveal="right">
+          <div class="flex flex-col gap-gutter-lg">
+            <!-- Top Row -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm pb-gutter-md border-b border-dashed border-outline-variant">
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Already have an account?
+                <a href="sign-in.html" class="font-label text-label-lg text-primary underline underline-offset-4 hover:text-secondary ml-1 transition-colors duration-300 ease-out hover:underline decoration-2">Log in</a>
+              </p>
+
+              <nav aria-label="Sign up progress" class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check</span>
+                  <span>Role</span>
+                </span>
+                <span class="w-3 border-t border-dashed border-outline-variant" aria-hidden="true"></span>
+                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check</span>
+                  <span>Details</span>
+                </span>
+                <span class="w-3 border-t border-dashed border-outline-variant" aria-hidden="true"></span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/15 text-primary border border-primary/30 font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                  <span class="w-4 h-4 rounded-full bg-primary text-on-primary inline-flex items-center justify-center text-[11px] font-bold">3</span>
+                  <span>Verify phone</span>
+                </span>
+              </nav>
+            </div>
+
+            <!-- Heading -->
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Verify your number
+              </h1>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                We sent a 6-digit code to <strong class="text-on-surface font-semibold tabular-nums">+234 803 ••• ••21</strong> on WhatsApp.
+              </p>
+            </div>
+
+            <!-- 6 Large OTP Input Boxes -->
+            <form id="otp-form" onsubmit="verifyOtp(event)" class="flex flex-col gap-gutter-lg pt-gutter-sm">
+              <div class="flex flex-col gap-2">
+                <label for="otp-1" class="font-label text-label-md text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-md">
+                  Enter 6-digit code
+                </label>
+                <div class="grid grid-cols-6 gap-2 sm:gap-gutter-md max-w-md">
+                  <input id="otp-1" type="text" inputmode="numeric" maxlength="1" autofocus aria-label="Digit 1" class="otp-box h-14 sm:h-16 w-full text-center rounded-md border-2 border-primary bg-surface-container-low font-headline text-headline-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                  <input id="otp-2" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2" class="otp-box h-14 sm:h-16 w-full text-center rounded-md border border-outline-variant bg-surface-container-low font-headline text-headline-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                  <input id="otp-3" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3" class="otp-box h-14 sm:h-16 w-full text-center rounded-md border border-outline-variant bg-surface-container-low font-headline text-headline-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                  <input id="otp-4" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4" class="otp-box h-14 sm:h-16 w-full text-center rounded-md border border-outline-variant bg-surface-container-low font-headline text-headline-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                  <input id="otp-5" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 5" class="otp-box h-14 sm:h-16 w-full text-center rounded-md border border-outline-variant bg-surface-container-low font-headline text-headline-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                  <input id="otp-6" type="text" inputmode="numeric" maxlength="1" aria-label="Digit 6" class="otp-box h-14 sm:h-16 w-full text-center rounded-md border border-outline-variant bg-surface-container-low font-headline text-headline-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                </div>
+                <p id="otp-error" class="hidden font-body text-body-sm text-error" role="alert">Enter all 6 digits of your verification code.</p>
+              </div>
+
+              <!-- Resend & Wrong Number Links -->
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                <button id="resend-btn" type="button" disabled onclick="resendCode()" class="font-label text-label-md text-on-surface-variant disabled:opacity-60 disabled:cursor-not-allowed tabular-nums">
+                  Resend code in <span id="resend-timer">0:42</span>
+                </button>
+
+                <button type="button" onclick="toggleChangePhone()" class="font-label text-label-md text-primary underline underline-offset-4 hover:text-secondary">
+                  Wrong number? Change it
+                </button>
+              </div>
+
+              <!-- Inline Change Number Drawer (Hidden by default) -->
+              <div id="change-phone-box" hidden class="p-gutter-md rounded-lg bg-surface-container-low border border-dashed border-outline-variant flex flex-col sm:flex-row gap-2">
+                <div class="flex flex-1 items-stretch rounded-md border border-outline-variant bg-surface-container-lowest overflow-hidden">
+                  <span class="inline-flex items-center px-3 bg-surface-container border-r border-outline-variant font-label text-label-md text-on-surface tabular-nums">+234</span>
+                  <input id="new-phone-input" type="tel" placeholder="803 456 7821" class="flex-1 border-0 bg-transparent px-3 py-2 font-body text-body-md text-on-surface tabular-nums focus:ring-0 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                </div>
+                <button type="button" onclick="saveNewPhone()" class="px-gutter-md py-2 rounded-full bg-primary text-on-primary font-label text-label-md group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Send code</button>
+              </div>
+
+              <!-- Security Note -->
+              <div class="flex items-start gap-2.5 p-gutter-md rounded-lg bg-surface-container-low border border-dashed border-outline-variant">
+                <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">shield</span>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Never share this code with anyone, including someone claiming to be from Abia Homes.
+                </p>
+              </div>
+
+              <!-- Desktop Verify CTA -->
+              <a href="sign-up-success.html" onclick="return validateOtpLink(event)" class="verify-cta-link hidden md:inline-flex w-full items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+                <span id="verify-submit-label" data-design-text-token="label-lg">Verify and continue</span>
+                <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </a>
+            </form>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile Sticky Bottom CTA -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-dashed border-outline-variant px-gutter-md py-3 shadow-lg">
+    <a href="sign-up-success.html" onclick="return validateOtpLink(event)" class="verify-cta-link w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+      <span id="verify-mobile-label" data-design-text-token="label-lg">Verify and continue</span>
+      <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+    </a>
+  </div>
+
+  <footer class="bg-surface-container text-on-surface border-t border-dashed border-outline-variant py-gutter-lg">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+      <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">
+        Abia Homes — Verified homes. Trusted agents. No hidden fees.
+      </p>
+      <a href="sign-up.html" class="font-body text-body-sm text-primary hover:underline transition-colors duration-300 ease-out underline-offset-4 decoration-2">Start over</a>
+    </div>
+  </footer>
+
+  <script>
+    const otpIds = ['otp-1', 'otp-2', 'otp-3', 'otp-4', 'otp-5', 'otp-6'];
+    function getOtpBoxes() {
+      return otpIds.map((id) => document.getElementById(id)).filter(Boolean);
+    }
+
+    // Preserve role query parameter on Verify links if present, without overwriting existing href base
+    (function preserveRoleParam() {
+      const role = new URLSearchParams(window.location.search).get('role');
+      if (role) {
+        document.querySelectorAll('.verify-cta-link').forEach((link) => {
+          const currentHref = link.getAttribute('href') || '';
+          if (currentHref && !currentHref.includes('role=')) {
+            const sep = currentHref.includes('?') ? '&' : '?';
+            link.setAttribute('href', currentHref + sep + 'role=' + encodeURIComponent(role));
+          }
+        });
+      }
+    })();
+
+    function setBoxError(box) {
+      box.setAttribute('aria-invalid', 'true');
+      box.classList.remove('border', 'border-outline-variant', 'border-primary', 'bg-surface-container-low');
+      box.classList.add('border-2', 'border-error', 'bg-error-container/20');
+    }
+
+    function clearBoxError(box, idx) {
+      box.setAttribute('aria-invalid', 'false');
+      box.classList.remove('border-2', 'border-error', 'bg-error-container/20');
+      if (idx === 0) {
+        box.classList.add('border-2', 'border-primary', 'bg-surface-container-low');
+      } else {
+        box.classList.add('border', 'border-outline-variant', 'bg-surface-container-low');
+      }
+    }
+
+    getOtpBoxes().forEach((box, idx) => {
+      box.addEventListener('input', (e) => {
+        const val = e.target.value.replace(/\D/g, '');
+        e.target.value = val.slice(-1);
+        const currentBoxes = getOtpBoxes();
+        const otpErrorEl = document.getElementById('otp-error');
+        if (/^\d$/.test(e.target.value)) {
+          clearBoxError(box, idx);
+        }
+        if (currentBoxes.every((b) => /^\d$/.test(b.value.trim())) && otpErrorEl) {
+          otpErrorEl.classList.add('hidden');
+        }
+        if (val && idx < currentBoxes.length - 1) {
+          currentBoxes[idx + 1].focus();
+        }
+      });
+      box.addEventListener('paste', (e) => {
+        const pasted = (e.clipboardData || window.clipboardData).getData('text').replace(/\D/g, '');
+        if (!pasted) return;
+        e.preventDefault();
+        const currentBoxes = getOtpBoxes();
+        const otpErrorEl = document.getElementById('otp-error');
+        pasted.slice(0, currentBoxes.length - idx).split('').forEach((ch, offset) => {
+          const targetBox = currentBoxes[idx + offset];
+          if (targetBox) {
+            targetBox.value = ch;
+            clearBoxError(targetBox, idx + offset);
+          }
+        });
+        if (currentBoxes.every((b) => /^\d$/.test(b.value.trim())) && otpErrorEl) {
+          otpErrorEl.classList.add('hidden');
+        }
+        const nextIdx = Math.min(idx + pasted.length, currentBoxes.length - 1);
+        if (currentBoxes[nextIdx]) currentBoxes[nextIdx].focus();
+      });
+      box.addEventListener('keydown', (e) => {
+        const currentBoxes = getOtpBoxes();
+        if (e.key === 'Backspace' && !box.value && idx > 0) {
+          currentBoxes[idx - 1].focus();
+        }
+      });
+    });
+
+    function validateOtpLink(e) {
+      const currentBoxes = getOtpBoxes();
+      const otpErrorEl = document.getElementById('otp-error');
+      let firstInvalid = null;
+
+      currentBoxes.forEach((box, idx) => {
+        const digit = (box.value || '').trim();
+        if (!/^\d$/.test(digit)) {
+          setBoxError(box);
+          if (!firstInvalid) firstInvalid = box;
+        } else {
+          clearBoxError(box, idx);
+        }
+      });
+
+      if (firstInvalid) {
+        if (e) e.preventDefault();
+        if (otpErrorEl) otpErrorEl.classList.remove('hidden');
+        firstInvalid.focus();
+        return false;
+      }
+
+      if (otpErrorEl) otpErrorEl.classList.add('hidden');
+      return true;
+    }
+
+    let seconds = 42;
+    const timerEl = document.getElementById('resend-timer');
+    const resendBtn = document.getElementById('resend-btn');
+    const interval = setInterval(() => {
+      seconds--;
+      if (seconds <= 0) {
+        clearInterval(interval);
+        resendBtn.disabled = false;
+        resendBtn.textContent = 'Resend code via WhatsApp';
+        resendBtn.classList.remove('text-on-surface-variant');
+        resendBtn.classList.add('text-primary', 'underline', 'underline-offset-4');
+      } else {
+        timerEl.textContent = '0:' + String(seconds).padStart(2, '0');
+      }
+    }, 1000);
+
+    function resendCode() {
+      seconds = 42;
+      resendBtn.disabled = true;
+      resendBtn.innerHTML = 'Code sent! Resend in <span id="resend-timer">0:42</span>';
+    }
+
+    function toggleChangePhone() {
+      const el = document.getElementById('change-phone-box');
+      el.hidden = !el.hidden;
+    }
+
+    function saveNewPhone() {
+      document.getElementById('change-phone-box').hidden = true;
+    }
+
+    function verifyOtp(e) {
+      if (e) e.preventDefault();
+    }
+  </script>
+
+
+
+  <!-- Scroll effects: visual states are Tailwind utilities; a small
+       IntersectionObserver script below only toggles those classes. -->
+  <div id="scroll-progress" class="fixed top-0 left-0 z-50 h-1 w-full origin-left scale-x-0 bg-secondary pointer-events-none" aria-hidden="true"></div>
+  <button id="back-to-top" type="button" aria-label="Back to top"
+    class="group fixed bottom-24 right-5 md:bottom-6 md:right-6 z-50 inline-flex h-11 w-11 items-center justify-center rounded-full bg-primary text-on-primary shadow-lg opacity-0 translate-y-4 pointer-events-none transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-xl active:scale-95 motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+    <span class="material-symbols-outlined transition-transform duration-300 ease-out group-hover:-translate-y-0.5" aria-hidden="true">arrow_upward</span>
+  </button>
+  <!-- Tailwind safelist: scroll-reveal states toggled by the script -->
+  <div class="hidden opacity-0 opacity-100 translate-y-8 translate-y-0 -translate-x-8 translate-x-8 translate-x-0 scale-95 scale-100 delay-100 delay-200 delay-300 will-change-transform" aria-hidden="true"></div>
+  <script>
+    (function () {
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+      var HIDDEN = {
+        up: ['opacity-0', 'translate-y-8'],
+        left: ['opacity-0', '-translate-x-8'],
+        right: ['opacity-0', 'translate-x-8'],
+        zoom: ['opacity-0', 'scale-95']
+      };
+      var SHOWN = ['opacity-100', 'translate-y-0', 'translate-x-0', 'scale-100'];
+
+      function cleanup(el) {
+        // Remove reveal-only classes so hover transitions stay snappy
+        SHOWN.concat(['will-change-transform', 'delay-100', 'delay-200', 'delay-300', 'duration-700'])
+          .forEach(function (c) { el.classList.remove(c); });
+        if (el.hasAttribute('data-hover-duration')) el.classList.add('duration-300');
+      }
+      function reveal(el) {
+        (HIDDEN[el.getAttribute('data-reveal')] || HIDDEN.up)
+          .forEach(function (c) { el.classList.remove(c); });
+        SHOWN.forEach(function (c) { el.classList.add(c); });
+        window.setTimeout(function () { cleanup(el); }, 950);
+      }
+
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(cleanup);
+      } else {
+        revealEls.forEach(function (el) {
+          if (el.classList.contains('duration-300')) {
+            el.setAttribute('data-hover-duration', '');
+            el.classList.remove('duration-300');
+          }
+          el.classList.add('transition-all', 'duration-700', 'ease-out', 'will-change-transform');
+          (HIDDEN[el.getAttribute('data-reveal')] || HIDDEN.up)
+            .forEach(function (c) { el.classList.add(c); });
+        });
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              reveal(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+
+      var progress = document.getElementById('scroll-progress');
+      var backToTop = document.getElementById('back-to-top');
+      var header = document.querySelector('header');
+      var ticking = false;
+      function onScroll() {
+        var y = window.scrollY || document.documentElement.scrollTop;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        if (progress) progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
+        if (header) {
+          header.classList.toggle('shadow-md', y > 10);
+          header.classList.toggle('shadow-sm', y <= 10);
+        }
+        if (backToTop) {
+          var show = y > 600;
+          backToTop.classList.toggle('opacity-0', !show);
+          backToTop.classList.toggle('translate-y-4', !show);
+          backToTop.classList.toggle('pointer-events-none', !show);
+          backToTop.classList.toggle('opacity-100', show);
+          backToTop.classList.toggle('translate-y-0', show);
+        }
+        ticking = false;
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+      }, { passive: true });
+      onScroll();
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        });
+      }
+    })();
+  </script>
+</body></html>

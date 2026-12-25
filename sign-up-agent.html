@@ -1,0 +1,706 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abia Homes — Sign Up: Agent</title>
+  <script src="js/tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-green': '#12352A',
+        'warm-cream': '#F6EFE3',
+        'terracotta': '#C75B39',
+        'ochre': '#E3A82B',
+        'charcoal': '#1C1B18',
+        'primary': '#12352A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3F9E8',
+        'on-primary-container': '#12352A',
+        'secondary': '#A13F1F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE8',
+        'on-secondary-container': '#711D00',
+        'tertiary': '#E3A82B',
+        'on-tertiary': '#1C1B18',
+        'tertiary-container': '#FFEED8',
+        'on-tertiary-container': '#422D00',
+        'surface': '#F6EFE3',
+        'surface-dim': '#E8E0D2',
+        'surface-bright': '#FFF9F0',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAF4EA',
+        'surface-container': '#EFE7D8',
+        'surface-container-high': '#E6DDD0',
+        'surface-container-highest': '#DDD3C4',
+        'on-surface': '#1C1B18',
+        'on-surface-variant': '#4A463E',
+        'outline': '#7B776D',
+        'outline-variant': '#CFC7B8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col pb-24 md:pb-0 selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navigation (Logged-Out State) -->
+  <header class="sticky top-0 z-40 bg-surface/95 border-b border-dashed border-outline-variant backdrop-blur-md shadow-sm transition-shadow duration-300">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-2 md:gap-gutter-md">
+      <a href="index.html" class="inline-flex items-center gap-2.5 md:gap-3 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md transition-colors duration-300 ease-out">
+        <span class="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-md bg-primary text-on-primary shadow-sm">
+          <svg width="24" height="22" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+            <path d="M2 12L9.5 3.5L17 12" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M5.5 11V20.5H13.5V11" stroke="#F6EFE3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M7.5 15.5H11.5" stroke="#E3A82B" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M18 6V20.5M23.5 6V20.5M18 13.25H23.5" stroke="#F6EFE3" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="flex flex-col">
+          <span class="font-headline text-headline-sm text-on-surface leading-none" data-design-text-token="headline-sm">Abia Homes</span>
+          <span class="hidden sm:block font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Aba Pilot</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="index.html#featured-homes" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Find a Home</a>
+        <a href="index.html#how-it-works" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">How It Works</a>
+        <a href="index.html#neighbourhoods" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Neighbourhoods</a>
+        <a href="index.html#verification" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Verification</a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:gap-gutter-md shrink-0">
+        <a href="sign-in.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="hidden sm:inline-flex items-center justify-center text-primary px-gutter-md py-2.5 rounded-full font-label text-label-lg hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out motion-reduce:transform-none hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.98]">
+          <span data-design-text-token="label-lg">Log in</span>
+        </a>
+        <a href="sign-up.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary text-on-primary px-3.5 md:px-gutter-lg py-2 md:py-2.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+          <span data-design-text-token="label-lg">Create free account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-gutter-lg md:py-gutter-xl">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Editorial Split-Screen Column -->
+        <aside class="lg:col-span-5 lg:sticky lg:top-24 relative rounded-xl overflow-hidden bg-primary text-on-primary min-h-[260px] lg:min-h-[640px] flex flex-col justify-between p-gutter-lg md:p-gutter-xl border border-dashed border-outline-variant" data-reveal="left">
+          <img src="images/image_3.png" alt="Verified Aba agent meeting a house seeker outside a residential building" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-deep-green via-deep-green/80 to-deep-green/40" aria-hidden="true"></div>
+
+          <div class="relative z-10 flex items-center justify-between gap-gutter-sm">
+            <div class="inline-flex items-center gap-2.5 bg-surface/95 text-on-surface px-3.5 py-2 rounded-full border border-dashed border-outline-variant">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-primary text-on-primary">
+                <svg width="14" height="13" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+                  <path d="M2 12L9.5 3.5L17 12" stroke="#F6EFE3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M5.5 11V20.5H13.5V11" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M7.5 15.5H11.5" stroke="#E3A82B" stroke-width="2.2" stroke-linecap="round"></path>
+                  <path d="M18 6V20.5M23.5 6V20.5M18 13.25H23.5" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round"></path>
+                </svg>
+              </span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Agent Application</span>
+            </div>
+          </div>
+
+          <div class="relative z-10 flex flex-col gap-gutter-md pt-gutter-xl">
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+              Find home. Build trust. <em class="italic font-medium text-tertiary">Start in Aba.</em>
+            </h2>
+
+            <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-dashed border-on-primary/30">
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">verified_user</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">ID-verified agents</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">videocam</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Video-checked listings</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">receipt_long</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">No hidden fees</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Right Agent Application Form Card -->
+        <section class="lg:col-span-7 bg-surface-container-lowest rounded-xl border border-dashed border-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg" data-reveal="right">
+          <!-- Top Row -->
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm pb-gutter-md border-b border-dashed border-outline-variant">
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              Already have an account?
+              <a href="sign-in.html" class="font-label text-label-lg text-primary underline underline-offset-4 hover:text-secondary ml-1 transition-colors duration-300 ease-out hover:underline decoration-2">Log in</a>
+            </p>
+
+            <nav aria-label="Sign up progress" class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+              <a href="sign-up.html" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check</span>
+                <span>Role</span>
+              </a>
+              <span class="w-3 border-t border-dashed border-outline-variant" aria-hidden="true"></span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/15 text-primary border border-primary/30 font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                <span class="w-4 h-4 rounded-full bg-primary text-on-primary inline-flex items-center justify-center text-[11px] font-bold">2</span>
+                <span>Details</span>
+              </span>
+              <span class="w-3 border-t border-dashed border-outline-variant" aria-hidden="true"></span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                <span>3 Verify phone</span>
+              </span>
+            </nav>
+          </div>
+
+          <!-- Heading -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="self-start inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+              Agent • Verification required before listings go live
+            </span>
+            <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+              Apply to join as an agent
+            </h1>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Tell us where you operate. We verify every agent before listings go live.
+            </p>
+          </div>
+
+          <!-- Google Button + Divider -->
+          <div class="flex flex-col gap-gutter-md">
+            <a href="verify-phone.html?role=agent" class="w-full inline-flex items-center justify-center gap-2.5 bg-surface-container-low text-on-surface border border-outline-variant px-gutter-lg py-3 rounded-full font-label text-label-lg hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"></path>
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"></path>
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"></path>
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"></path>
+              </svg>
+              <span data-design-text-token="label-lg">Continue with Google</span>
+            </a>
+            <div class="flex items-center gap-gutter-md">
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">or</span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+            </div>
+          </div>
+
+          <form onsubmit="handleAgentSubmit(event)" class="flex flex-col gap-gutter-md">
+            <!-- Common Details -->
+            <div class="flex flex-col gap-1.5">
+              <label for="agent-name" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Full name</label>
+              <input id="agent-name" type="text" required placeholder="e.g. Chinedu Okafor" oninput="clearFieldError(&#39;agent-name&#39;, &#39;agent-name-error&#39;)" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+              <p id="agent-name-error" class="hidden font-body text-body-sm text-error" role="alert">Enter your full name.</p>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="agent-phone" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Phone / WhatsApp number</label>
+              <div id="agent-phone-wrap" class="flex items-stretch rounded-md border border-outline-variant bg-surface-container-low/50 overflow-hidden focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/25">
+                <span class="inline-flex items-center px-3 bg-surface-container border-r border-outline-variant font-label text-label-lg text-on-surface tabular-nums">+234</span>
+                <input id="agent-phone" type="tel" required placeholder="803 456 7890" oninput="clearWrapError(&#39;agent-phone&#39;, &#39;agent-phone-wrap&#39;, &#39;agent-phone-error&#39;)" class="flex-1 border-0 bg-transparent px-3.5 py-2.5 font-body text-body-md text-on-surface tabular-nums focus:ring-0 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+              </div>
+              <p id="agent-phone-error" class="hidden font-body text-body-sm text-error" role="alert">Enter a valid 10-digit Nigerian phone number (e.g. 803 456 7890).</p>
+              <label class="inline-flex items-center gap-2 pt-0.5 cursor-pointer">
+                <input type="checkbox" checked class="rounded-sm border-outline text-primary focus:ring-primary">
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">This number is on WhatsApp</span>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="flex flex-col gap-1.5">
+                <label for="agent-email" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Email address</label>
+                <input id="agent-email" type="email" required placeholder="chinedu@aba-realty.ng" oninput="clearFieldError(&#39;agent-email&#39;, &#39;agent-email-error&#39;)" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                <p id="agent-email-error" class="hidden font-body text-body-sm text-error" role="alert">Enter a valid email address.</p>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="agent-password" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Password</label>
+                <div class="relative flex items-center">
+                  <input id="agent-password" type="password" required minlength="8" placeholder="Create password" oninput="clearFieldError(&#39;agent-password&#39;, &#39;agent-password-error&#39;)" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 pl-3.5 pr-11 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                  <button type="button" onclick="togglePassword(&#39;agent-password&#39;, this)" aria-label="Show password" class="absolute right-3 text-on-surface-variant hover:text-primary">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                  </button>
+                </div>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">At least 8 characters with a number</span>
+                <p id="agent-password-error" class="hidden font-body text-body-sm text-error" role="alert">Password must be at least 8 characters and include a number.</p>
+              </div>
+            </div>
+
+            <!-- Agent-Specific Fields -->
+            <div class="pt-gutter-sm border-t border-dashed border-outline-variant flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-1.5">
+                  <label for="agent-business" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Agency or business name <span class="text-on-surface-variant font-normal">(optional)</span></label>
+                  <input id="agent-business" type="text" placeholder="e.g. Ogbor Hill Shelter Ltd" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label for="agent-exp" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Years of experience</label>
+                  <select id="agent-exp" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                    <option>Less than 1</option>
+                    <option selected>1–3</option>
+                    <option>4–7</option>
+                    <option>8+</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Operating Areas Chips -->
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Main operating areas</span>
+                <div id="agent-areas" class="flex flex-wrap gap-2">
+                  <button type="button" onclick="toggleChip(this)" aria-pressed="true" class="px-3 py-1.5 rounded-full border border-primary bg-primary text-on-primary font-label text-label-sm group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Ogbor Hill</button>
+                  <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-3 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-sm hover:border-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Ariaria</button>
+                  <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-3 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-sm hover:border-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Osisioma</button>
+                  <button type="button" onclick="toggleChip(this)" aria-pressed="true" class="px-3 py-1.5 rounded-full border border-primary bg-primary text-on-primary font-label text-label-sm group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Umungasi</button>
+                  <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-3 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-sm hover:border-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Uratta</button>
+                  <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-3 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-sm hover:border-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Aba-Owerri Road</button>
+                  <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-3 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-sm hover:border-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Eziukwu</button>
+                  <button type="button" onclick="toggleChip(this)" aria-pressed="false" class="px-3 py-1.5 rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-sm hover:border-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">Faulks Road</button>
+                </div>
+                <p id="agent-areas-error" class="hidden font-body text-body-sm text-error" role="alert">Select at least one operating area in Aba.</p>
+              </div>
+
+              <!-- Office Address -->
+              <div class="flex flex-col gap-1.5">
+                <label for="agent-office" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Office address or usual operating base in Aba</label>
+                <input id="agent-office" type="text" required placeholder="e.g. 14 Ikot Ekpene Road, Ogbor Hill, Aba" oninput="clearFieldError(&#39;agent-office&#39;, &#39;agent-office-error&#39;)" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                <p id="agent-office-error" class="hidden font-body text-body-sm text-error" role="alert">Enter your office address or usual operating base in Aba.</p>
+              </div>
+
+              <!-- ID Type & Upload Placeholder -->
+              <div class="flex flex-col gap-1.5">
+                <label for="agent-idtype" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Government-issued ID type</label>
+                <select id="agent-idtype" onchange="clearFieldError(&#39;agent-idtype&#39;, &#39;agent-idtype-error&#39;)" class="w-full rounded-md border border-outline-variant bg-surface-container-low/50 px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/25 focus:outline-none transition-all duration-300 ease-out hover:border-primary/60 focus:-translate-y-px focus:shadow-md motion-reduce:transform-none">
+                  <option>NIN slip/card</option>
+                  <option>Driver&#39;s licence</option>
+                  <option>International passport</option>
+                  <option>Voter&#39;s card</option>
+                </select>
+                <p id="agent-idtype-error" class="hidden font-body text-body-sm text-error" role="alert">Select a government-issued ID type.</p>
+              </div>
+
+              <label class="flex flex-col items-center justify-center gap-2 p-gutter-lg rounded-lg border-2 border-dashed border-outline-variant bg-surface-container-low hover:border-primary cursor-pointer transition-colors text-center">
+                <span class="material-symbols-outlined text-[28px] text-primary" aria-hidden="true">upload_file</span>
+                <span id="agent-upload-text" class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Upload ID for verification — JPG, PNG or PDF</span>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Max 5 MB • Reviewed privately by our Aba verification team</span>
+                <input type="file" accept=".jpg,.jpeg,.png,.pdf" class="sr-only" onchange="handleFileSelect(this, &#39;agent-upload-text&#39;)">
+              </label>
+            </div>
+
+            <!-- Checkboxes -->
+            <div class="flex flex-col gap-2.5 pt-1">
+              <label class="flex items-start gap-2.5 cursor-pointer">
+                <input id="agent-conduct-check" type="checkbox" required onchange="clearAgreementsError()" class="mt-0.5 rounded-sm border-outline text-primary focus:ring-primary">
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">
+                  I agree to list only real homes, state all fees upfront, and accept removal if I post a fake listing.
+                </span>
+              </label>
+              <label class="flex items-start gap-2.5 cursor-pointer">
+                <input id="agent-terms-check" type="checkbox" required onchange="clearAgreementsError()" class="mt-0.5 rounded-sm border-outline text-primary focus:ring-primary">
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">
+                  I agree to the <a href="#" class="text-primary underline transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Terms of Use</a> and <a href="#" class="text-primary underline transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Privacy Policy</a>
+                </span>
+              </label>
+              <p id="agent-agreements-error" class="hidden font-body text-body-sm text-error" role="alert">Please accept both the agent listing honesty pledge and the Terms of Use &amp; Privacy Policy.</p>
+              <label class="flex items-start gap-2.5 cursor-pointer">
+                <input type="checkbox" class="mt-0.5 rounded-sm border-outline text-primary focus:ring-primary">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Send me WhatsApp updates about new homes and inspections
+                </span>
+              </label>
+            </div>
+
+            <!-- BVN Trust Note -->
+            <div class="flex items-center gap-2.5 p-3 rounded-md bg-surface-container-low border border-dashed border-outline-variant">
+              <span class="material-symbols-outlined text-[18px] text-primary shrink-0" aria-hidden="true">lock</span>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                We will never ask for your BVN or bank details to create an account.
+              </p>
+            </div>
+
+            <!-- Desktop Submit CTA -->
+            <div class="hidden md:flex flex-col gap-2">
+              <a href="verify-phone.html?role=agent" onclick="return validateAgentLink(event)" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+                <span id="agent-submit-label" data-design-text-token="label-lg">Submit agent application</span>
+                <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+              </a>
+              <p class="font-body text-body-sm text-on-surface-variant text-center" data-design-text-token="body-sm">
+                Your account stays in verification pending until our team confirms your identity and operating area.
+              </p>
+            </div>
+          </form>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile Sticky Bottom CTA -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-dashed border-outline-variant px-gutter-md py-3 shadow-lg">
+    <a href="verify-phone.html?role=agent" onclick="return validateAgentLink(event)" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+      <span id="agent-mobile-label" data-design-text-token="label-lg">Submit agent application</span>
+      <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+    </a>
+  </div>
+
+  <footer class="bg-surface-container text-on-surface border-t border-dashed border-outline-variant py-gutter-lg">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+      <p class="font-body text-body-sm text-on-surface-variant text-balance" data-design-text-token="body-sm">
+        Abia Homes — Verified homes. Trusted agents. No hidden fees.
+      </p>
+      <a href="sign-up.html" class="font-body text-body-sm text-primary hover:underline transition-colors duration-300 ease-out underline-offset-4 decoration-2">Change role</a>
+    </div>
+  </footer>
+
+  <script>
+    function togglePassword(id, btn) {
+      const input = document.getElementById(id);
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+        btn.setAttribute('aria-label', 'Hide password');
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+        btn.setAttribute('aria-label', 'Show password');
+      }
+    }
+
+    function showFieldError(inputId, errorId) {
+      const input = document.getElementById(inputId);
+      const err = document.getElementById(errorId);
+      if (err) err.classList.remove('hidden');
+      if (input) {
+        input.setAttribute('aria-invalid', 'true');
+        input.classList.remove('border', 'border-outline-variant', 'bg-surface-container-low/50');
+        input.classList.add('border-2', 'border-error', 'bg-error-container/20');
+      }
+    }
+
+    function clearFieldError(inputId, errorId) {
+      const input = document.getElementById(inputId);
+      const err = document.getElementById(errorId);
+      if (err) err.classList.add('hidden');
+      if (input) {
+        input.setAttribute('aria-invalid', 'false');
+        input.classList.remove('border-2', 'border-error', 'bg-error-container/20');
+        input.classList.add('border', 'border-outline-variant', 'bg-surface-container-low/50');
+      }
+    }
+
+    function showWrapError(inputId, wrapId, errorId) {
+      const input = document.getElementById(inputId);
+      const wrap = document.getElementById(wrapId);
+      const err = document.getElementById(errorId);
+      if (err) err.classList.remove('hidden');
+      if (input) input.setAttribute('aria-invalid', 'true');
+      if (wrap) {
+        wrap.classList.remove('border', 'border-outline-variant', 'bg-surface-container-low/50');
+        wrap.classList.add('border-2', 'border-error', 'bg-error-container/20');
+      }
+    }
+
+    function clearWrapError(inputId, wrapId, errorId) {
+      const input = document.getElementById(inputId);
+      const wrap = document.getElementById(wrapId);
+      const err = document.getElementById(errorId);
+      if (err) err.classList.add('hidden');
+      if (input) input.setAttribute('aria-invalid', 'false');
+      if (wrap) {
+        wrap.classList.remove('border-2', 'border-error', 'bg-error-container/20');
+        wrap.classList.add('border', 'border-outline-variant', 'bg-surface-container-low/50');
+      }
+    }
+
+    function clearAgreementsError() {
+      const conduct = document.getElementById('agent-conduct-check');
+      const terms = document.getElementById('agent-terms-check');
+      const err = document.getElementById('agent-agreements-error');
+      if (conduct && conduct.checked && terms && terms.checked && err) {
+        err.classList.add('hidden');
+      }
+    }
+
+    function toggleChip(btn) {
+      const active = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', active ? 'false' : 'true');
+      if (active) {
+        btn.classList.remove('border-primary', 'bg-primary', 'text-on-primary');
+        btn.classList.add('border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+      } else {
+        btn.classList.remove('border-outline-variant', 'bg-surface-container-lowest', 'text-on-surface');
+        btn.classList.add('border-primary', 'bg-primary', 'text-on-primary');
+      }
+      const selectedAreas = document.querySelectorAll('#agent-areas [aria-pressed="true"]');
+      const areaErr = document.getElementById('agent-areas-error');
+      if (selectedAreas.length > 0 && areaErr) {
+        areaErr.classList.add('hidden');
+      }
+    }
+
+    function handleFileSelect(input, labelId) {
+      if (input.files && input.files[0]) {
+        document.getElementById(labelId).textContent = 'Selected: ' + input.files[0].name;
+      }
+    }
+
+    function validateAgentLink(e) {
+      const nameInput = document.getElementById('agent-name');
+      const phoneInput = document.getElementById('agent-phone');
+      const emailInput = document.getElementById('agent-email');
+      const passInput = document.getElementById('agent-password');
+      const areasWrap = document.getElementById('agent-areas');
+      const areaErr = document.getElementById('agent-areas-error');
+      const officeInput = document.getElementById('agent-office');
+      const idTypeSelect = document.getElementById('agent-idtype');
+      const conductCheck = document.getElementById('agent-conduct-check');
+      const termsCheck = document.getElementById('agent-terms-check');
+      const agreementsErr = document.getElementById('agent-agreements-error');
+
+      let firstInvalid = null;
+
+      if (!nameInput.value.trim()) {
+        showFieldError('agent-name', 'agent-name-error');
+        if (!firstInvalid) firstInvalid = nameInput;
+      } else {
+        clearFieldError('agent-name', 'agent-name-error');
+      }
+
+      const phoneDigits = phoneInput.value.replace(/\D/g, '');
+      if (phoneDigits.length !== 10) {
+        showWrapError('agent-phone', 'agent-phone-wrap', 'agent-phone-error');
+        if (!firstInvalid) firstInvalid = phoneInput;
+      } else {
+        clearWrapError('agent-phone', 'agent-phone-wrap', 'agent-phone-error');
+      }
+
+      const emailVal = emailInput.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+        showFieldError('agent-email', 'agent-email-error');
+        if (!firstInvalid) firstInvalid = emailInput;
+      } else {
+        clearFieldError('agent-email', 'agent-email-error');
+      }
+
+      const passVal = passInput.value;
+      if (passVal.length < 8 || !/\d/.test(passVal)) {
+        showFieldError('agent-password', 'agent-password-error');
+        if (!firstInvalid) firstInvalid = passInput;
+      } else {
+        clearFieldError('agent-password', 'agent-password-error');
+      }
+
+      const selectedAreas = areasWrap.querySelectorAll('[aria-pressed="true"]');
+      if (selectedAreas.length === 0) {
+        areaErr.classList.remove('hidden');
+        if (!firstInvalid) firstInvalid = areasWrap.querySelector('button');
+      } else {
+        areaErr.classList.add('hidden');
+      }
+
+      if (!officeInput.value.trim()) {
+        showFieldError('agent-office', 'agent-office-error');
+        if (!firstInvalid) firstInvalid = officeInput;
+      } else {
+        clearFieldError('agent-office', 'agent-office-error');
+      }
+
+      if (!idTypeSelect.value) {
+        showFieldError('agent-idtype', 'agent-idtype-error');
+        if (!firstInvalid) firstInvalid = idTypeSelect;
+      } else {
+        clearFieldError('agent-idtype', 'agent-idtype-error');
+      }
+
+      if (!conductCheck.checked || !termsCheck.checked) {
+        agreementsErr.classList.remove('hidden');
+        if (!firstInvalid) firstInvalid = !conductCheck.checked ? conductCheck : termsCheck;
+      } else {
+        agreementsErr.classList.add('hidden');
+      }
+
+      if (firstInvalid) {
+        if (e) e.preventDefault();
+        firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        firstInvalid.focus();
+        return false;
+      }
+
+      return true;
+    }
+
+    function handleAgentSubmit(e) {
+      if (e) e.preventDefault();
+    }
+  </script>
+
+
+
+  <!-- Scroll effects: visual states are Tailwind utilities; a small
+       IntersectionObserver script below only toggles those classes. -->
+  <div id="scroll-progress" class="fixed top-0 left-0 z-50 h-1 w-full origin-left scale-x-0 bg-secondary pointer-events-none" aria-hidden="true"></div>
+  <button id="back-to-top" type="button" aria-label="Back to top"
+    class="group fixed bottom-24 right-5 md:bottom-6 md:right-6 z-50 inline-flex h-11 w-11 items-center justify-center rounded-full bg-primary text-on-primary shadow-lg opacity-0 translate-y-4 pointer-events-none transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-xl active:scale-95 motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+    <span class="material-symbols-outlined transition-transform duration-300 ease-out group-hover:-translate-y-0.5" aria-hidden="true">arrow_upward</span>
+  </button>
+  <!-- Tailwind safelist: scroll-reveal states toggled by the script -->
+  <div class="hidden opacity-0 opacity-100 translate-y-8 translate-y-0 -translate-x-8 translate-x-8 translate-x-0 scale-95 scale-100 delay-100 delay-200 delay-300 will-change-transform" aria-hidden="true"></div>
+  <script>
+    (function () {
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+      var HIDDEN = {
+        up: ['opacity-0', 'translate-y-8'],
+        left: ['opacity-0', '-translate-x-8'],
+        right: ['opacity-0', 'translate-x-8'],
+        zoom: ['opacity-0', 'scale-95']
+      };
+      var SHOWN = ['opacity-100', 'translate-y-0', 'translate-x-0', 'scale-100'];
+
+      function cleanup(el) {
+        // Remove reveal-only classes so hover transitions stay snappy
+        SHOWN.concat(['will-change-transform', 'delay-100', 'delay-200', 'delay-300', 'duration-700'])
+          .forEach(function (c) { el.classList.remove(c); });
+        if (el.hasAttribute('data-hover-duration')) el.classList.add('duration-300');
+      }
+      function reveal(el) {
+        (HIDDEN[el.getAttribute('data-reveal')] || HIDDEN.up)
+          .forEach(function (c) { el.classList.remove(c); });
+        SHOWN.forEach(function (c) { el.classList.add(c); });
+        window.setTimeout(function () { cleanup(el); }, 950);
+      }
+
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(cleanup);
+      } else {
+        revealEls.forEach(function (el) {
+          if (el.classList.contains('duration-300')) {
+            el.setAttribute('data-hover-duration', '');
+            el.classList.remove('duration-300');
+          }
+          el.classList.add('transition-all', 'duration-700', 'ease-out', 'will-change-transform');
+          (HIDDEN[el.getAttribute('data-reveal')] || HIDDEN.up)
+            .forEach(function (c) { el.classList.add(c); });
+        });
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              reveal(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+
+      var progress = document.getElementById('scroll-progress');
+      var backToTop = document.getElementById('back-to-top');
+      var header = document.querySelector('header');
+      var ticking = false;
+      function onScroll() {
+        var y = window.scrollY || document.documentElement.scrollTop;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        if (progress) progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
+        if (header) {
+          header.classList.toggle('shadow-md', y > 10);
+          header.classList.toggle('shadow-sm', y <= 10);
+        }
+        if (backToTop) {
+          var show = y > 600;
+          backToTop.classList.toggle('opacity-0', !show);
+          backToTop.classList.toggle('translate-y-4', !show);
+          backToTop.classList.toggle('pointer-events-none', !show);
+          backToTop.classList.toggle('opacity-100', show);
+          backToTop.classList.toggle('translate-y-0', show);
+        }
+        ticking = false;
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+      }, { passive: true });
+      onScroll();
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        });
+      }
+    })();
+  </script>
+</body></html>

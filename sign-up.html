@@ -1,0 +1,521 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abia Homes — Sign Up: Choose Role</title>
+  <script src="js/tailwind.js"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-green': '#12352A',
+        'warm-cream': '#F6EFE3',
+        'terracotta': '#C75B39',
+        'ochre': '#E3A82B',
+        'charcoal': '#1C1B18',
+        'primary': '#12352A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3F9E8',
+        'on-primary-container': '#12352A',
+        'secondary': '#A13F1F',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE8',
+        'on-secondary-container': '#711D00',
+        'tertiary': '#E3A82B',
+        'on-tertiary': '#1C1B18',
+        'tertiary-container': '#FFEED8',
+        'on-tertiary-container': '#422D00',
+        'surface': '#F6EFE3',
+        'surface-dim': '#E8E0D2',
+        'surface-bright': '#FFF9F0',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FAF4EA',
+        'surface-container': '#EFE7D8',
+        'surface-container-high': '#E6DDD0',
+        'surface-container-highest': '#DDD3C4',
+        'on-surface': '#1C1B18',
+        'on-surface-variant': '#4A463E',
+        'outline': '#7B776D',
+        'outline-variant': '#CFC7B8',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="stylesheet" href="css/fonts.css">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col pb-24 md:pb-0 selection:bg-primary selection:text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navigation (Logged-Out State) -->
+  <header class="sticky top-0 z-40 bg-surface/95 border-b border-dashed border-outline-variant backdrop-blur-md shadow-sm transition-shadow duration-300">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-2 md:gap-gutter-md">
+      <a href="index.html" class="inline-flex items-center gap-2.5 md:gap-3 shrink-0 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md transition-colors duration-300 ease-out">
+        <span class="inline-flex items-center justify-center w-9 h-9 md:w-10 md:h-10 rounded-md bg-primary text-on-primary shadow-sm">
+          <svg width="24" height="22" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+            <path d="M2 12L9.5 3.5L17 12" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M5.5 11V20.5H13.5V11" stroke="#F6EFE3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M7.5 15.5H11.5" stroke="#E3A82B" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M18 6V20.5M23.5 6V20.5M18 13.25H23.5" stroke="#F6EFE3" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </span>
+        <span class="flex flex-col">
+          <span class="font-headline text-headline-sm text-on-surface leading-none" data-design-text-token="headline-sm">Abia Homes</span>
+          <span class="hidden sm:block font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Aba Pilot</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="index.html#featured-homes" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Find a Home</a>
+        <a href="index.html#how-it-works" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">How It Works</a>
+        <a href="index.html#neighbourhoods" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Neighbourhoods</a>
+        <a href="index.html#verification" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Verification</a>
+      </nav>
+
+      <div class="flex items-center gap-2 md:gap-gutter-md shrink-0">
+        <a href="sign-in.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="hidden sm:inline-flex items-center justify-center text-primary px-gutter-md py-2.5 rounded-full font-label text-label-lg hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out motion-reduce:transform-none hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 active:scale-[0.98]">
+          <span data-design-text-token="label-lg">Log in</span>
+        </a>
+        <a href="sign-up.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-primary text-on-primary px-3.5 md:px-gutter-lg py-2 md:py-2.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+          <span data-design-text-token="label-lg">Create free account</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-gutter-lg md:py-gutter-xl">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+        <!-- Left Editorial Split-Screen Column -->
+        <aside class="lg:col-span-5 relative rounded-xl overflow-hidden bg-primary text-on-primary min-h-[280px] lg:min-h-[680px] flex flex-col justify-between p-gutter-lg md:p-gutter-xl border border-dashed border-outline-variant" data-reveal="left">
+          <img src="images/image_1.png" alt="Modern Nigerian residential apartment building in Aba, Abia State" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 ease-out hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-deep-green via-deep-green/80 to-deep-green/40" aria-hidden="true"></div>
+
+          <!-- Top Brand Badge -->
+          <div class="relative z-10 flex items-center justify-between gap-gutter-sm">
+            <div class="inline-flex items-center gap-2.5 bg-surface/95 text-on-surface px-3.5 py-2 rounded-full border border-dashed border-outline-variant">
+              <span class="inline-flex items-center justify-center w-6 h-6 rounded-sm bg-primary text-on-primary">
+                <svg width="14" height="13" viewBox="0 0 26 24" fill="none" aria-hidden="true">
+                  <path d="M2 12L9.5 3.5L17 12" stroke="#F6EFE3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M5.5 11V20.5H13.5V11" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M7.5 15.5H11.5" stroke="#E3A82B" stroke-width="2.2" stroke-linecap="round"></path>
+                  <path d="M18 6V20.5M23.5 6V20.5M18 13.25H23.5" stroke="#F6EFE3" stroke-width="2.2" stroke-linecap="round"></path>
+                </svg>
+              </span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Abia Homes • Aba</span>
+            </div>
+          </div>
+
+          <!-- Bottom Editorial Copy & Trust Points -->
+          <div class="relative z-10 flex flex-col gap-gutter-md pt-gutter-xl">
+            <h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">
+              Find home. Build trust. <em class="italic font-medium text-tertiary">Start in Aba.</em>
+            </h2>
+
+            <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-dashed border-on-primary/30">
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">verified_user</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">ID-verified agents</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">videocam</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Video-checked listings</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-[20px] text-tertiary" aria-hidden="true">receipt_long</span>
+                <span class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">No hidden fees</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Right Sign-Up Card Column -->
+        <section class="lg:col-span-7 bg-surface-container-lowest rounded-xl border border-dashed border-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col justify-between gap-gutter-lg" data-reveal="right">
+          <div class="flex flex-col gap-gutter-lg">
+            <!-- Top Row: Already have an account + Step Progress -->
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-sm pb-gutter-md border-b border-dashed border-outline-variant">
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                Already have an account?
+                <a href="sign-in.html" class="font-label text-label-lg text-primary underline underline-offset-4 hover:text-secondary ml-1 transition-colors duration-300 ease-out hover:underline decoration-2">Log in</a>
+              </p>
+
+              <!-- 3-Step Progress Indicator -->
+              <nav aria-label="Sign up progress" class="flex items-center gap-gutter-xs sm:gap-gutter-sm">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/15 text-primary border border-primary/30 font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                  <span class="w-4 h-4 rounded-full bg-primary text-on-primary inline-flex items-center justify-center text-[11px] font-bold">1</span>
+                  <span>Role</span>
+                </span>
+                <span class="w-3 border-t border-dashed border-outline-variant" aria-hidden="true"></span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                  <span>2 Details</span>
+                </span>
+                <span class="w-3 border-t border-dashed border-outline-variant" aria-hidden="true"></span>
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                  <span>3 Verify phone</span>
+                </span>
+              </nav>
+            </div>
+
+            <!-- Form Heading -->
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Join Abia Homes
+              </h1>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                One account. Choose how you will use Abia Homes.
+              </p>
+            </div>
+
+            <!-- Role Radio Cards -->
+            <div role="radiogroup" aria-label="Choose your Abia Homes role" class="flex flex-col gap-gutter-md">
+
+              <!-- Role 1: Client -->
+              <button type="button" role="radio" aria-checked="false" data-role="client" onclick="selectRole(&#39;client&#39;)" class="role-card text-left w-full p-gutter-md md:p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-low/60 hover:bg-surface-container-low hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary flex items-start gap-gutter-md group transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] motion-reduce:transform-none" data-reveal="up">
+                <span class="role-icon w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">home_work</span>
+                </span>
+                <span class="flex-1 flex flex-col gap-1.5">
+                  <span class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">CLIENT</span>
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                      Active immediately
+                    </span>
+                  </span>
+                  <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">I am looking for a home</span>
+                  <span class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Search verified homes, see true move-in costs, save favourites, and book inspections.
+                  </span>
+                </span>
+                <span class="role-check w-6 h-6 rounded-full border-2 border-outline inline-flex items-center justify-center shrink-0 mt-1 text-on-primary">
+                  <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">check</span>
+                </span>
+              </button>
+
+              <!-- Role 2: Agent -->
+              <button type="button" role="radio" aria-checked="false" data-role="agent" onclick="selectRole(&#39;agent&#39;)" class="role-card text-left w-full p-gutter-md md:p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-low/60 hover:bg-surface-container-low hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary flex items-start gap-gutter-md group transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] motion-reduce:transform-none delay-100" data-reveal="up">
+                <span class="role-icon w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">badge</span>
+                </span>
+                <span class="flex-1 flex flex-col gap-1.5">
+                  <span class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">AGENT</span>
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                      Verification required before listings go live
+                    </span>
+                  </span>
+                  <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">I help people find homes</span>
+                  <span class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Connect with serious house seekers in your operating area.
+                  </span>
+                </span>
+                <span class="role-check w-6 h-6 rounded-full border-2 border-outline inline-flex items-center justify-center shrink-0 mt-1 text-on-primary">
+                  <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">check</span>
+                </span>
+              </button>
+
+              <!-- Role 3: Landlord -->
+              <button type="button" role="radio" aria-checked="false" data-role="landlord" onclick="selectRole(&#39;landlord&#39;)" class="role-card text-left w-full p-gutter-md md:p-gutter-lg rounded-lg border border-outline-variant bg-surface-container-low/60 hover:bg-surface-container-low hover:border-primary/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary flex items-start gap-gutter-md group transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-md active:scale-[0.99] motion-reduce:transform-none delay-200" data-reveal="up">
+                <span class="role-icon w-11 h-11 rounded-md bg-surface-container text-primary inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[24px]" aria-hidden="true">key</span>
+                </span>
+                <span class="flex-1 flex flex-col gap-1.5">
+                  <span class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-design-text-token="label-md">LANDLORD</span>
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm transition-transform duration-300 ease-out hover:scale-105" data-design-text-token="label-sm">
+                      Ownership verification required
+                    </span>
+                  </span>
+                  <span class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">I own a property to rent out</span>
+                  <span class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                    Reach verified house seekers without relying only on roadside agents.
+                  </span>
+                </span>
+                <span class="role-check w-6 h-6 rounded-full border-2 border-outline inline-flex items-center justify-center shrink-0 mt-1 text-on-primary">
+                  <span class="material-symbols-outlined text-[16px] hidden" aria-hidden="true">check</span>
+                </span>
+              </button>
+            </div>
+
+            <!-- Important Verification & MVP Role Lock Notes -->
+            <div class="p-gutter-md rounded-lg bg-surface-container-low border border-dashed border-outline-variant flex flex-col gap-2">
+              <div class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <p class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">
+                  Agents and landlords are verified before they can publish listings. A Verified badge is earned, never automatic.
+                </p>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant pl-7" data-design-text-token="body-sm">
+                Choose carefully — role changes require support approval so fake agents cannot switch accounts freely.
+              </p>
+            </div>
+          </div>
+
+          <!-- Desktop Continue CTA -->
+          <div class="hidden md:flex flex-col gap-2 pt-gutter-sm border-t border-dashed border-outline-variant">
+            <button id="desktop-continue-disabled" type="button" disabled data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg disabled:opacity-45 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+              <span data-design-text-token="label-lg">Select a role to continue</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </button>
+            <a id="desktop-continue-client" hidden href="sign-up-client.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+              <span data-design-text-token="label-lg">Continue as Client</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a id="desktop-continue-agent" hidden href="sign-up-agent.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+              <span data-design-text-token="label-lg">Apply as an Agent</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a id="desktop-continue-landlord" hidden href="sign-up-landlord.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+              <span data-design-text-token="label-lg">Apply as a Landlord</span>
+              <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Mobile Sticky Bottom CTA -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-dashed border-outline-variant px-gutter-md py-3 shadow-lg">
+    <button id="mobile-continue-disabled" type="button" disabled class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg disabled:opacity-45 disabled:cursor-not-allowed group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+      <span data-design-text-token="label-lg">Select a role to continue</span>
+      <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+    </button>
+    <a id="mobile-continue-client" hidden href="sign-up-client.html" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+      <span data-design-text-token="label-lg">Continue as Client</span>
+      <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+    </a>
+    <a id="mobile-continue-agent" hidden href="sign-up-agent.html" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+      <span data-design-text-token="label-lg">Apply as an Agent</span>
+      <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+    </a>
+    <a id="mobile-continue-landlord" hidden href="sign-up-landlord.html" class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary px-gutter-lg py-3.5 rounded-full font-label text-label-lg hover:bg-primary/90 group transition-all duration-300 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transform-none hover:shadow-lg">
+      <span data-design-text-token="label-lg">Apply as a Landlord</span>
+      <span class="material-symbols-outlined text-[18px] transition-transform duration-300 ease-out group-hover:translate-x-1" aria-hidden="true">arrow_forward</span>
+    </a>
+  </div>
+
+  <!-- Minimal Logged-Out Footer -->
+  <footer class="bg-surface-container text-on-surface border-t border-dashed border-outline-variant py-gutter-lg">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+        Abia Homes — Verified homes. Trusted agents. No hidden fees.
+      </p>
+      <div class="flex items-center gap-gutter-md">
+        <a href="index.html#verification" class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Verification standards</a>
+        <a href="index.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary transition-colors duration-300 ease-out underline-offset-4 hover:underline decoration-2">Back to home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let selectedRole = null;
+
+    function selectRole(role) {
+      selectedRole = role;
+      document.querySelectorAll('.role-card').forEach(card => {
+        const isMatch = card.dataset.role === role;
+        card.setAttribute('aria-checked', isMatch ? 'true' : 'false');
+        const checkCircle = card.querySelector('.role-check');
+        const checkIcon = checkCircle.querySelector('.material-symbols-outlined');
+        const roleIcon = card.querySelector('.role-icon');
+
+        if (isMatch) {
+          card.classList.remove('border', 'border-outline-variant', 'bg-surface-container-low/60');
+          card.classList.add('border-2', 'border-primary', 'bg-primary-container/25');
+          checkCircle.classList.remove('border-2', 'border-outline');
+          checkCircle.classList.add('bg-primary', 'border-2', 'border-primary');
+          checkIcon.classList.remove('hidden');
+          roleIcon.classList.remove('bg-surface-container');
+          roleIcon.classList.add('bg-primary', 'text-on-primary');
+        } else {
+          card.classList.remove('border-2', 'border-primary', 'bg-primary-container/25');
+          card.classList.add('border', 'border-outline-variant', 'bg-surface-container-low/60');
+          checkCircle.classList.remove('bg-primary', 'border-primary');
+          checkCircle.classList.add('border-2', 'border-outline');
+          checkIcon.classList.add('hidden');
+          roleIcon.classList.remove('bg-primary', 'text-on-primary');
+          roleIcon.classList.add('bg-surface-container', 'text-primary');
+        }
+      });
+
+      document.getElementById('desktop-continue-disabled').hidden = true;
+      document.getElementById('mobile-continue-disabled').hidden = true;
+
+      ['client', 'agent', 'landlord'].forEach(r => {
+        const show = r === role;
+        document.getElementById('desktop-continue-' + r).hidden = !show;
+        document.getElementById('mobile-continue-' + r).hidden = !show;
+      });
+    }
+  </script>
+
+
+
+  <!-- Scroll effects: visual states are Tailwind utilities; a small
+       IntersectionObserver script below only toggles those classes. -->
+  <div id="scroll-progress" class="fixed top-0 left-0 z-50 h-1 w-full origin-left scale-x-0 bg-secondary pointer-events-none" aria-hidden="true"></div>
+  <button id="back-to-top" type="button" aria-label="Back to top"
+    class="group fixed bottom-24 right-5 md:bottom-6 md:right-6 z-50 inline-flex h-11 w-11 items-center justify-center rounded-full bg-primary text-on-primary shadow-lg opacity-0 translate-y-4 pointer-events-none transition-all duration-300 ease-out hover:-translate-y-0.5 hover:shadow-xl active:scale-95 motion-reduce:transform-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+    <span class="material-symbols-outlined transition-transform duration-300 ease-out group-hover:-translate-y-0.5" aria-hidden="true">arrow_upward</span>
+  </button>
+  <!-- Tailwind safelist: scroll-reveal states toggled by the script -->
+  <div class="hidden opacity-0 opacity-100 translate-y-8 translate-y-0 -translate-x-8 translate-x-8 translate-x-0 scale-95 scale-100 delay-100 delay-200 delay-300 will-change-transform" aria-hidden="true"></div>
+  <script>
+    (function () {
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+      var HIDDEN = {
+        up: ['opacity-0', 'translate-y-8'],
+        left: ['opacity-0', '-translate-x-8'],
+        right: ['opacity-0', 'translate-x-8'],
+        zoom: ['opacity-0', 'scale-95']
+      };
+      var SHOWN = ['opacity-100', 'translate-y-0', 'translate-x-0', 'scale-100'];
+
+      function cleanup(el) {
+        // Remove reveal-only classes so hover transitions stay snappy
+        SHOWN.concat(['will-change-transform', 'delay-100', 'delay-200', 'delay-300', 'duration-700'])
+          .forEach(function (c) { el.classList.remove(c); });
+        if (el.hasAttribute('data-hover-duration')) el.classList.add('duration-300');
+      }
+      function reveal(el) {
+        (HIDDEN[el.getAttribute('data-reveal')] || HIDDEN.up)
+          .forEach(function (c) { el.classList.remove(c); });
+        SHOWN.forEach(function (c) { el.classList.add(c); });
+        window.setTimeout(function () { cleanup(el); }, 950);
+      }
+
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(cleanup);
+      } else {
+        revealEls.forEach(function (el) {
+          if (el.classList.contains('duration-300')) {
+            el.setAttribute('data-hover-duration', '');
+            el.classList.remove('duration-300');
+          }
+          el.classList.add('transition-all', 'duration-700', 'ease-out', 'will-change-transform');
+          (HIDDEN[el.getAttribute('data-reveal')] || HIDDEN.up)
+            .forEach(function (c) { el.classList.add(c); });
+        });
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              reveal(entry.target);
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(function (el) { observer.observe(el); });
+      }
+
+      var progress = document.getElementById('scroll-progress');
+      var backToTop = document.getElementById('back-to-top');
+      var header = document.querySelector('header');
+      var ticking = false;
+      function onScroll() {
+        var y = window.scrollY || document.documentElement.scrollTop;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        if (progress) progress.style.transform = 'scaleX(' + (max > 0 ? Math.min(y / max, 1) : 0) + ')';
+        if (header) {
+          header.classList.toggle('shadow-md', y > 10);
+          header.classList.toggle('shadow-sm', y <= 10);
+        }
+        if (backToTop) {
+          var show = y > 600;
+          backToTop.classList.toggle('opacity-0', !show);
+          backToTop.classList.toggle('translate-y-4', !show);
+          backToTop.classList.toggle('pointer-events-none', !show);
+          backToTop.classList.toggle('opacity-100', show);
+          backToTop.classList.toggle('translate-y-0', show);
+        }
+        ticking = false;
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+      }, { passive: true });
+      onScroll();
+      if (backToTop) {
+        backToTop.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+        });
+      }
+    })();
+  </script>
+</body></html>
